@@ -1,6 +1,6 @@
 # Client Intake Questionnaire
 
-A pre-kickoff intake system for small business owners. Use this to gather the information you need before a kickoff call — so the call itself can focus on strategy and relationship, not background details.
+A pre-kickoff intake system for small business owners. Use this to gather the information you need before a kickoff call, so the call itself can focus on strategy and relationship, not background details.
 
 ---
 
@@ -17,7 +17,7 @@ A good intake questionnaire flips this. By the time you get on the call, you alr
 **AI prompt (to generate a custom intake form for your business):**
 
 ```
-I run a [type of business] and I'm creating an intake questionnaire for new clients. My clients typically hire me for [describe your main services]. I need a short intake form — no more than 10 questions — that helps me understand:
+I run a [type of business] and I'm creating an intake questionnaire for new clients. My clients typically hire me for [describe your main services]. I need a short intake form (no more than 10 questions) that helps me understand:
 - What they're trying to accomplish
 - What they've already tried
 - How they prefer to communicate
@@ -37,7 +37,7 @@ These 10 questions work across most service businesses. Customize the language t
 
 **1. What's the main thing you're hoping to accomplish by working together?**
 
-*Why this matters: Gets past the surface-level request to the actual goal. "I need a new website" often means "I need more leads" — and those require very different approaches.*
+*Why this matters: Gets past the surface-level request to the actual goal. "I need a new website" often means "I need more leads", and those require very different approaches.*
 
 ---
 
@@ -65,7 +65,7 @@ These 10 questions work across most service businesses. Customize the language t
 
 ---
 
-**6. What does a successful outcome look like to you — specifically?**
+**6. What does a successful outcome look like to you, specifically?**
 
 *Why this matters: "Success" means different things to different people. One client wants a 30% revenue increase. Another just wants to stop feeling overwhelmed. You need to know what you're actually being measured against.*
 
@@ -83,9 +83,9 @@ These 10 questions work across most service businesses. Customize the language t
 
 ---
 
-**9. Is there anything about your business, your situation, or this project that I should know — something that might affect how we work together?**
+**9. Is there anything about your business, your situation, or this project that I should know, something that might affect how we work together?**
 
-*Why this matters: This open-ended question catches things your structured questions miss. Seasonal business cycles, a recent team change, a complicated history with a past vendor — things that matter but don't fit neatly into a form.*
+*Why this matters: This open-ended question catches things your structured questions miss. Seasonal business cycles, a recent team change, a complicated history with a past vendor: things that matter but don't fit neatly into a form.*
 
 ---
 
@@ -121,5 +121,5 @@ Here are the intake responses from a new client named [client name]. They hired 
 
 ---
 
-*Part of the [Pro-How Client Onboarding Pack](https://pro-how.com)*
+*Part of the [Pro-How AI Client Onboarding Pack](https://pro-how.com)*
 *Learn more about AI-assisted business systems at [pro-how.com](https://pro-how.com)*

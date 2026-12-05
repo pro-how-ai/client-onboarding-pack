@@ -21,12 +21,12 @@ I just signed a new client for my [type of business] business. Their name is [cl
 - Tells them exactly what happens next (I'll reach out within [X] business days to schedule our kickoff call)
 - Ends with something that makes them feel like they made a great decision
 
-My business name is [your business name]. My name is [your name]. Keep the tone [warm/professional/casual — pick one]. No more than 200 words.
+My business name is [your business name]. My name is [your name]. Keep the tone [warm/professional/casual: pick one]. No more than 200 words.
 ```
 
 **Template:**
 
-Subject: You're in — here's what comes next
+Subject: You're in! Here's what comes next
 
 Hi [Client Name],
 
@@ -34,7 +34,7 @@ Really glad to have you on board.
 
 We're going to be working on [brief project description], and I want you to know right from the start that I take this seriously. You made a decision to invest in [what the service solves], and I'm here to make sure that investment pays off.
 
-Here's what happens next: I'll be reaching out within [X] business days to schedule our kickoff call. Before then, I'll send over a short intake questionnaire — it takes about 10 minutes and helps me show up to that call fully prepared.
+Here's what happens next: I'll be reaching out within [X] business days to schedule our kickoff call. Before then, I'll send over a short intake questionnaire: it takes about 10 minutes and helps me show up to that call fully prepared.
 
 If you have questions in the meantime, reply here. I check this inbox [daily/regularly].
 
@@ -61,7 +61,7 @@ My name is [your name]. My business is [your business name].
 
 **Template:**
 
-Subject: Welcome aboard — next steps inside
+Subject: Welcome aboard! Next steps inside
 
 Hi [Client Name],
 
@@ -70,7 +70,7 @@ Thank you for choosing [Your Business]. I'm looking forward to working with you 
 This email confirms that your onboarding is underway. Here's what to expect over the next few days:
 
 **Step 1: Intake questionnaire**
-I'll send this separately within [X] hours. It's short — about 10 minutes — and helps me come to our kickoff call prepared instead of spending that time on background.
+I'll send this separately within [X] hours. It's short (about 10 minutes) and helps me come to our kickoff call prepared instead of spending that time on background.
 
 **Step 2: Kickoff call**
 Once I review your intake responses, I'll send a scheduling link for our kickoff call. This call is where we align on goals, timeline, and how we'll work together.
@@ -97,7 +97,7 @@ Write a short, confident welcome email for a new client named [client name] who 
 
 **Template:**
 
-Subject: You're all set — one thing to do
+Subject: You're all set (one thing to do)
 
 Hi [Client Name],
 
@@ -120,5 +120,5 @@ Once I have your responses, I'll reach out to schedule.
 
 ---
 
-*Part of the [Pro-How Client Onboarding Pack](https://pro-how.com)*
+*Part of the [Pro-How AI Client Onboarding Pack](https://pro-how.com)*
 *Learn more about AI-assisted business systems at [pro-how.com](https://pro-how.com)*

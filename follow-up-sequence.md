@@ -113,7 +113,7 @@ As always, reply here if you have questions.
 
 ## Email 3: Milestone Check-In
 
-**Send at your first defined milestone — a deliverable, a decision point, or a scheduled review.**
+**Send at your first defined milestone: a deliverable, a decision point, or a scheduled review.**
 
 This email closes a loop and opens the next one. It invites honest feedback while the work is still in progress, which is far easier to act on than feedback after the project is complete.
 
@@ -135,7 +135,7 @@ Subject: [Milestone name] is ready for your review
 
 Hi [Client Name],
 
-[Milestone] is done. [One sentence on what they can expect to find or what was delivered — include a link or attachment if applicable.]
+[Milestone] is done. [One sentence on what they can expect to find or what was delivered. Include a link or attachment if applicable.]
 
 I'd love your honest take on one thing: [Specific question about the work. For example: "Does this feel like it captures the direction we talked about in our kickoff?" or "Is there anything here that doesn't fit how you'd present this to your own clients?"]
 
@@ -157,6 +157,6 @@ Talk soon,
 
 ---
 
-*Part of the [Pro-How Client Onboarding Pack](https://pro-how.com)*
+*Part of the [Pro-How AI Client Onboarding Pack](https://pro-how.com)*
 *Learn more about AI-assisted business systems at [pro-how.com](https://pro-how.com)*
 *Want to automate this sequence inside your CRM? [pro-how.com/crm-setup-and-ai-integration/](https://pro-how.com/crm-setup-and-ai-integration/)*

@@ -1,6 +1,6 @@
 # Client Onboarding Pack
 
-A complete AI-assisted onboarding system for small business owners — built to make new clients feel confident, informed, and ready to work with you from day one.
+A complete AI-assisted onboarding system for small business owners, built to make new clients feel confident, informed, and ready to work with you from day one.
 
 This pack covers every stage of the onboarding process: the welcome, the intake, the kickoff, and the follow-up. Each template is designed to be used with AI tools like ChatGPT or Claude, so you can personalize them quickly without starting from scratch every time.
 
@@ -34,7 +34,7 @@ You do not need to use every file in order. Start with whatever part of onboardi
 
 ## Why onboarding matters more than most owners think
 
-The first 72 hours after a client says yes sets the tone for the entire relationship. A slow, disorganized start signals that the work ahead might be the same. A fast, professional one does the opposite — it confirms that they made the right choice.
+The first 72 hours after a client says yes sets the tone for the entire relationship. A slow, disorganized start signals that the work ahead might be the same. A fast, professional one does the opposite: it confirms that they made the right choice.
 
 Most small business owners have the skills to deliver great work. The onboarding process is often where the experience breaks down, not because of bad intentions, but because there's no system.
 
@@ -44,14 +44,22 @@ This pack gives you the system.
 
 ## Want help building a client onboarding process that fits your business?
 
-Pro-How helps small business owners use AI to build real systems — not just templates — for how they work.
+Pro-How AI helps small business owners use AI to build real systems, not just templates, for how they work.
 
-- [AI Training and Strategy](https://pro-how.com) — start here if you're new to using AI in your business
-- [CRM Setup and AI Integration](https://pro-how.com/crm-setup-and-ai-integration/) — connect your onboarding workflow to your CRM
-- [AI Phone and Booking Agent](https://pro-how.com/ai-phone-and-booking-agent/) — never miss a new client inquiry again
-- [AI Hero Mini Challenge](https://pro-how.com/ai-hero-mini-challenge/) — a beginner-friendly paid training to get you using AI in 5 days
+- [Book a free AI consultation](https://cal.com/rdytogokev/free-ai-consultation-meeting): talk through where AI fits in your business
+- [AI Training and Strategy](https://pro-how.com): start here if you're new to using AI in your business
+- [CRM Setup and AI Integration](https://pro-how.com/crm-setup-and-ai-integration/): connect your onboarding workflow to your CRM
+- [AI Phone and Booking Agent](https://pro-how.com/ai-phone-and-booking-agent/): never miss a new client inquiry again
+- [Business AI Policy Builder](https://pro-how.com/business-ai-policy-builder/): a plain-language AI use policy for your team
 
 ---
 
-*Built by [Pro-How](https://pro-how.com) — AI training, strategy, and automation for small business owners.*
+## License
+
+Free to use and adapt under [CC BY 4.0](./LICENSE). Please credit Pro-How AI ([pro-how.com](https://pro-how.com)).
+Copyright © 2026 Better The World, LLC.
+
+---
+
+*Built by [Pro-How AI](https://pro-how.com): AI training, strategy, and automation for small business owners.*
 *Myrtle Beach, South Carolina*

@@ -1,6 +1,6 @@
 # Kickoff Call Prep Checklist
 
-Everything to do before, during, and right after a client kickoff call — including AI prompts to help you prepare faster and follow up better.
+Everything to do before, during, and right after a client kickoff call, including AI prompts to help you prepare faster and follow up better.
 
 ---
 
@@ -8,7 +8,7 @@ Everything to do before, during, and right after a client kickoff call — inclu
 
 A kickoff call sets the tone for the entire client relationship. Walk in underprepared and you signal that this is how the work will go. Walk in organized and focused and the client feels the confidence of someone who takes their business seriously.
 
-This checklist is designed to take under 30 minutes to work through — less if you use the AI prompts.
+This checklist is designed to take under 30 minutes to work through, less if you use the AI prompts.
 
 ---
 
@@ -56,19 +56,19 @@ I have a kickoff call tomorrow with [client name/business]. They [brief descript
 
 Kickoff calls without an agenda drift. Set one and share it with the client 24 hours before the call if possible. A solid kickoff agenda covers:
 
-- [ ] Introductions (if needed) — 2-3 minutes
-- [ ] Confirm the goal and scope — 5 minutes
-- [ ] Review timeline and milestones — 5 minutes
-- [ ] Discuss communication preferences and cadence — 3 minutes
-- [ ] Address any open questions from the intake — 10 minutes
-- [ ] Confirm next steps before hanging up — 5 minutes
+- [ ] Introductions (if needed): 2-3 minutes
+- [ ] Confirm the goal and scope: 5 minutes
+- [ ] Review timeline and milestones: 5 minutes
+- [ ] Discuss communication preferences and cadence: 3 minutes
+- [ ] Address any open questions from the intake: 10 minutes
+- [ ] Confirm next steps before hanging up: 5 minutes
 
 Total: 30 minutes. Leave buffer if the client is a talker.
 
 **AI prompt:**
 
 ```
-Create a 45-minute kickoff call agenda for a [type of project] with a new client. The main goal of the call is to [your goal — e.g., align on scope, build trust, clarify timeline]. Format it as a simple list with time estimates and a one-sentence note about what each section should accomplish.
+Create a 45-minute kickoff call agenda for a [type of project] with a new client. The main goal of the call is to [your goal: e.g., align on scope, build trust, clarify timeline]. Format it as a simple list with time estimates and a one-sentence note about what each section should accomplish.
 ```
 
 ---
@@ -138,7 +138,7 @@ I just finished a kickoff call with [client name]. Here are my rough notes: [pas
 
 ### 2. Send the post-kickoff follow-up email
 
-Use the follow-up sequence in `follow-up-sequence.md` — specifically Email 1, which should go out within 2 hours of the call ending.
+Use the follow-up sequence in `follow-up-sequence.md`, specifically Email 1, which should go out within 2 hours of the call ending.
 
 ---
 
@@ -148,5 +148,5 @@ Log the call, update the project status, and set reminders for your next actions
 
 ---
 
-*Part of the [Pro-How Client Onboarding Pack](https://pro-how.com)*
+*Part of the [Pro-How AI Client Onboarding Pack](https://pro-how.com)*
 *Learn more about connecting your onboarding workflow to a CRM at [pro-how.com/crm-setup-and-ai-integration/](https://pro-how.com/crm-setup-and-ai-integration/)*
